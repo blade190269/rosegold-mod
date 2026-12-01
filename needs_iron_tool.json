@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "rosegold:rose_gold_ore",
+    "rosegold:deepslate_rose_gold_ore",
+    "rosegold:rose_gold_block"
+  ]
+}

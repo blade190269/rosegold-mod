@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "group": "rose_gold_ingot",
+  "ingredient": {
+    "item": "rosegold:raw_rose_gold"
+  },
+  "result": {
+    "id": "rosegold:rose_gold_ingot"
+  },
+  "experience": 1.0,
+  "cookingtime": 100
+}
